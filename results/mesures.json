@@ -1,0 +1,14 @@
+{
+  "etape 1": {
+    "locations confirmées (10 unités, 50 clients)": 10,
+    "table large : colonnes d'attributs": 18,
+    "table large : cases vides (%)": 82.1,
+    "recherche à 3 critères, table large (ms)": 2.568,
+    "recherche à 3 critères, EAV (ms)": 4.266,
+    "jointures en EAV pour 3 critères": 3,
+    "expérience: EAV 1 critères (ms)": 8.23,
+    "expérience: EAV 2 critères (ms)": 4.576,
+    "expérience: EAV 3 critères (ms)": 5.989,
+    "expérience: EAV 4 critères (ms)": 2.537
+  }
+}
