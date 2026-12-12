@@ -105,5 +105,22 @@
     "expérience: référence « JX-671 », mots, pertinents dans le top 5": 1,
     "expérience: référence « JX-671 », sens, pertinents dans le top 5": 0,
     "expérience: référence « JX-671 », fusion, pertinents dans le top 5": 1
+  },
+  "etape 7": {
+    "location directe sur quatre bases, 2 articles (ms)": 22.272,
+    "location directe, panne du graphe : locations vues en erreur (sur 20)": 7,
+    "location directe, panne du graphe : incohérences restantes": 24,
+    "location fiable, panne du graphe : locations vues en erreur (sur 20)": 0,
+    "location fiable : événements en attente à la fin de la panne": 7,
+    "location fiable : incohérences avant rattrapage": 36,
+    "location fiable : incohérences après rattrapage": 0,
+    "rattrapage des événements en attente (ms)": 106.4,
+    "location fiable sur quatre bases, 2 articles (ms)": 21.302,
+    "expérience: panne de 3 locations, événements en attente": 3,
+    "expérience: panne de 3 locations, rattrapage (ms)": 49.8,
+    "expérience: panne de 7 locations, événements en attente": 7,
+    "expérience: panne de 7 locations, rattrapage (ms)": 118.2,
+    "expérience: panne de 15 locations, événements en attente": 15,
+    "expérience: panne de 15 locations, rattrapage (ms)": 195.2
   }
 }
