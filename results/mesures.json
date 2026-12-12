@@ -65,5 +65,19 @@
     "expérience: débit d'écriture de la 2e table (par s)": 4379,
     "expérience: équipement 7, table dédiée (ms)": 0.572,
     "expérience: équipement 7, ALLOW FILTERING (ms)": 79.669
+  },
+  "etape 5": {
+    "2 sauts, Cypher (ms)": 3.943,
+    "2 sauts, SQL (ms)": 71.56,
+    "3 sauts, Cypher (ms)": 36.876,
+    "3 sauts, SQL (ms)": 1404.007,
+    "« ponceuse pour la terrasse » : équipements pour la terrasse parmi 50 trouvés par le nom": 21,
+    "équipements pour la terrasse introuvables par le nom": 337,
+    "expérience: équipement très loué, nombre de clients": 27,
+    "expérience: équipement très loué, Cypher 2 sauts (ms)": 4.432,
+    "expérience: équipement très loué, SQL 2 sauts (ms)": 42.39,
+    "expérience: équipement peu loué, nombre de clients": 2,
+    "expérience: équipement peu loué, Cypher 2 sauts (ms)": 2.918,
+    "expérience: équipement peu loué, SQL 2 sauts (ms)": 42.903
   }
 }
