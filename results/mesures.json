@@ -79,5 +79,31 @@
     "expérience: équipement peu loué, nombre de clients": 2,
     "expérience: équipement peu loué, Cypher 2 sauts (ms)": 2.918,
     "expérience: équipement peu loué, SQL 2 sauts (ms)": 42.903
+  },
+  "etape 6": {
+    "ef_search choisi": 320,
+    "rappel@10 à ce réglage": 0.833,
+    "MRR · mots · mots-clés": 1.0,
+    "MRR · mots · intention": 0.62,
+    "MRR · mots · référence": 1.0,
+    "MRR · sens · mots-clés": 0.62,
+    "MRR · sens · intention": 0.77,
+    "MRR · sens · référence": 0.0,
+    "MRR · fusion · mots-clés": 1.0,
+    "MRR · fusion · intention": 0.88,
+    "MRR · fusion · référence": 0.88,
+    "expérience: mots-clés, mots, pertinents dans le top 5": 5,
+    "expérience: mots-clés, sens, pertinents dans le top 5": 5,
+    "expérience: mots-clés, fusion, pertinents dans le top 5": 5,
+    "expérience: intention, mots, pertinents dans le top 5": 0,
+    "expérience: mots-clés « nettoyeur haute pression », mots, pertinents dans le top 5": 5,
+    "expérience: mots-clés « nettoyeur haute pression », sens, pertinents dans le top 5": 5,
+    "expérience: mots-clés « nettoyeur haute pression », fusion, pertinents dans le top 5": 5,
+    "expérience: intention « déplacer une armoire très lourde », mots, pertinents dans le top 5": 0,
+    "expérience: intention « déplacer une armoire très lourde », sens, pertinents dans le top 5": 0,
+    "expérience: intention « déplacer une armoire très lourde », fusion, pertinents dans le top 5": 0,
+    "expérience: référence « JX-671 », mots, pertinents dans le top 5": 1,
+    "expérience: référence « JX-671 », sens, pertinents dans le top 5": 0,
+    "expérience: référence « JX-671 », fusion, pertinents dans le top 5": 1
   }
 }
